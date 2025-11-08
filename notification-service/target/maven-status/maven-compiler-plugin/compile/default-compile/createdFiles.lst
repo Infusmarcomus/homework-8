@@ -1,0 +1,9 @@
+com/example/notificationservice/service/EmailService.class
+com/example/notificationservice/HeartbeatScheduler.class
+com/example/notificationservice/dto/EmailRequest.class
+com/example/notificationservice/service/NotificationService.class
+com/example/notificationservice/config/ConfigClient.class
+com/example/notificationservice/kafka/UserEventsConsumer.class
+com/example/notificationservice/NotificationServiceApplication.class
+com/example/notificationservice/controller/HealthController.class
+com/example/notificationservice/controller/EmailController.class

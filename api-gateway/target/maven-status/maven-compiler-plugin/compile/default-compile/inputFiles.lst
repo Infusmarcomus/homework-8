@@ -1,0 +1,6 @@
+/Users/arturmarchenko/homework-8/api-gateway/src/main/java/com/example/apigateway/discovery/ServiceDiscoveryClient.java
+/Users/arturmarchenko/homework-8/api-gateway/src/main/java/com/example/apigateway/circuitbreaker/CircuitBreakerState.java
+/Users/arturmarchenko/homework-8/api-gateway/src/main/java/com/example/apigateway/ApiGatewayApplication.java
+/Users/arturmarchenko/homework-8/api-gateway/src/main/java/com/example/apigateway/controller/GatewayController.java
+/Users/arturmarchenko/homework-8/api-gateway/src/main/java/com/example/apigateway/circuitbreaker/CircuitBreakerOpenException.java
+/Users/arturmarchenko/homework-8/api-gateway/src/main/java/com/example/apigateway/circuitbreaker/CircuitBreaker.java

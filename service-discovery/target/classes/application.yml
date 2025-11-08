@@ -1,0 +1,21 @@
+server:
+  port: 8761
+
+spring:
+  datasource:
+    url: jdbc:postgresql://${DATABASE_HOST:localhost}:5432/postgres
+    username: ${DATABASE_USER:postgres}
+    password: ${DATABASE_PASSWORD:postgres}
+  application:
+    name: service-discovery
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+logging:
+  level:
+    com.example.servicediscovery: INFO
+    org.springframework.web: INFO

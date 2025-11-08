@@ -1,0 +1,18 @@
+
+custom:
+  discovery:
+    url: http://service-discovery:8761
+    register-url: /discovery/register
+    services-url: /discovery/services
+
+spring:
+  kafka:
+    bootstrap-servers: kafka:29092
+  datasource:
+    url: jdbc:postgresql://postgres:5432/postgres
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+server:
+  port: 8080
